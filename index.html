@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Feed</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="mains.js"></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <h1>Network</h1>
+    </header>
+
+    <main class="container">
+        
+        <section class="profile-card">
+    <div class="avatar">
+        <img src="./imagentrabajo.jpeg" alt="profile-img" class="profile-img">
+    </div>
+    <h2>Almendra Gallardo</h2>
+</section>
+
+        <section class="feed">
+            <h2>Your Feed</h2>
+
+            <div class="post-card" id="post-1">
+                <div class="post-header">
+                    <h3>Chrollo Lucilfer</h3>
+                    <div class="likes-container">
+                        <span class="likes-counter">0 like(s)</span>
+                        <button class="like-btn" onclick="increaseLikes(1)">Like</button>
+                    </div>
+                </div>
+                <p class="post-content">Acabo de configurar este nuevo bot de Discord, cuéntenme que opinan ustedes. <a href="#">link</a></p>
+            </div>
+
+            <div class="post-card" id="post-2">
+                <div class="post-header">
+                    <h3>Howl Jenkins</h3>
+                    <div class="likes-container">
+                        <span class="likes-counter">0 like(s)</span>
+                        <button class="like-btn" onclick="increaseLikes(2)">Like</button>
+                    </div>
+                </div>
+                <p class="post-content">Acabo de terminar este <a href="#">nuevo comic</a>, denle un vistazo.</p>
+            </div>
+
+            <div class="post-card" id="post-3">
+                <div class="post-header">
+                    <h3>Gojo Satoru</h3>
+                    <div class="likes-container">
+                        <span class="likes-counter">0 like(s)</span>
+                        <button class="like-btn" onclick="increaseLikes(3)">Like</button>
+                    </div>
+                </div>
+                <p class="post-content">No puedo dejar de escuchar este <a href="#">album</a>. ¿A quién más le gusta?</p>
+            </div>
+
+        </section>
+    </main>
+
+</body>
+</html>
